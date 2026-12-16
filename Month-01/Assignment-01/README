@@ -1,1 +1,54 @@
+# Python Operators – Minor Project
 
+## Project Information
+- **Organization:** Bleep Education
+- **Internship:** Cogniza
+- **Subject:** Python Programming
+- **Level:** Beginner
+- **Total Questions:** 50
+- **Programming Language:** Python
+- **IDE:** Jupyter Notebook
+
+## Project Overview
+This minor project focuses on understanding and implementing six categories of Python operators through 50 practical programming exercises.
+
+The objective is to develop a clear understanding of how operators work in Python through calculations, comparisons, logical expressions, membership checks, and object identity.
+
+## Topics Covered
+
+| No. | Operator Category | Questions |
+|---|---|---|
+| 01 | Arithmetic Operators | 1–15 |
+| 02 | Assignment Operators | 16–23 |
+| 03 | Comparison Operators | 24–32 |
+| 04 | Logical Operators | 33–40 |
+| 05 | Membership Operators | 41–45 |
+| 06 | Identity Operators | 46–50 |
+
+## Tools and Technologies
+- Python
+- Jupyter Notebook
+- Google Colab
+
+## Assignment Guidelines Followed
+- Each question is written in a separate code cell.
+- Outputs are displayed for all questions.
+- Meaningful variable names are used.
+- Comments are included where necessary.
+- Assignment restrictions are followed.
+
+## Learning Outcomes
+- Understand six categories of Python operators.
+- Perform mathematical calculations.
+- Apply assignment and comparison operators.
+- Evaluate multiple conditions using logical operators.
+- Check values using membership operators.
+- Understand object identity and its difference from value equality.
+
+## Project File
+`Bleep_Education_Python_Operators_Minor_Project.ipynb`
+
+## Completion Status
+**Completed**
+
+This project helped strengthen my Python fundamentals through practical programming exercises.
