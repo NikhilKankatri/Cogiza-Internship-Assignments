@@ -1,1 +1,41 @@
+# Assignment 01 – Python Programming
 
+## Internship Details
+- **Organization:** Cogniza
+- **Internship Duration:** 3 Months
+- **Assignment Number:** 01
+- **Domain:** Python Programming
+
+## Overview
+This folder contains the first assignment completed as part of my Cogniza internship.
+
+The assignment focuses on understanding Python fundamentals and applying programming concepts through practical exercises.
+
+## Assignment Details
+
+### Python Operators – Bleep Education
+- **Topic:** Python Operators
+- **Level:** Beginner
+- **Total Questions:** 50
+- **Programming Language:** Python
+- **IDE:** Jupyter Notebook
+
+## Folder Structure
+
+```text
+Assignment-01/
+│
+├── README.md
+│
+└── Python-Operators/
+    ├── README.md
+    └── Bleep_Education_Python_Operators_Minor_Project.ipynb
+```
+
+## Learning Objectives
+- Strengthen Python programming fundamentals.
+- Understand different categories of operators.
+- Develop logical and problem-solving skills.
+- Practise writing and executing Python programs.
+
+**Status:** Completed
